@@ -1,0 +1,11 @@
+{
+  "item.swordsmod.thunder_sword": "Thunder Sword",
+  "item.swordsmod.thunder_sword.desc": "Hit a player and lightning strikes them.",
+  "item.swordsmod.thunder_sword.desc2": "Cooldown: 40 seconds.",
+  "item.swordsmod.reaper_sword": "Reaper Sword",
+  "item.swordsmod.reaper_sword.desc": "Starts with Sharpness II.",
+  "item.swordsmod.reaper_sword.desc2": "Every kill grants +1 Sharpness level.",
+  "item.swordsmod.detonator_sword": "Detonator Sword",
+  "item.swordsmod.detonator_sword.desc": "Hit a player and 10 TNT spawn next to them.",
+  "item.swordsmod.detonator_sword.desc2": "Cooldown: 2 minutes."
+}

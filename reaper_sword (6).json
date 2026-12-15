@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" N ", "DCD", "CCC"],
+  "key": { "N": "minecraft:netherite_ingot", "D": "minecraft:diamond_sword", "C": "minecraft:copper_block" },
+  "result": {
+    "id": "swordsmod:reaper_sword",
+    "count": 1,
+    "components": { "minecraft:enchantments": { "minecraft:sharpness": 2 } }
+  }
+}

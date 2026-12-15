@@ -1,0 +1,11 @@
+{
+  "item.swordsmod.thunder_sword": "Miecz Gromu",
+  "item.swordsmod.thunder_sword.desc": "Uderz gracza, a trafi go piorun.",
+  "item.swordsmod.thunder_sword.desc2": "Odnowienie: 40 sekund.",
+  "item.swordsmod.reaper_sword": "Miecz Żniwiarza",
+  "item.swordsmod.reaper_sword.desc": "Zaczyna z Ostrością II.",
+  "item.swordsmod.reaper_sword.desc2": "Każde zabójstwo daje +1 poziom Ostrości.",
+  "item.swordsmod.detonator_sword": "Miecz Detonatora",
+  "item.swordsmod.detonator_sword.desc": "Uderz gracza, a obok niego pojawi się 10 TNT.",
+  "item.swordsmod.detonator_sword.desc2": "Odnowienie: 2 minuty."
+}
