@@ -1,24 +1,44 @@
-# Trzy Miecze (Fabric, Minecraft 26.1.2)
+# Magic Swords (Fabric mod, Minecraft 26.1.2)
 
-## Budowanie .jar
-Potrzebujesz JDK 25 (np. Temurin 25) i internetu.
+Trzy miecze dostępne w zakładce **Combat** ekwipunku trybu Creative:
 
-    ./gradlew build        (Windows: gradlew.bat build)
+| Miecz | Efekt |
+|---|---|
+| Miecz Pioruna | co 10 s trafienie przeciwnika wywołuje uderzenie pioruna |
+| Miecz TNT | co 40 s trafienie przeciwnika tworzy 10 podpalonych TNT obok niego |
+| Miecz Teleportacji | co 30 s trafienie przeciwnika teleportuje cię tuż za niego |
 
-Gotowy plik: `build/libs/swordsmod-1.0.0.jar` (NIE bierz pliku `-sources`).
-Wrzuć go do `mods/` razem z Fabric Loader 0.20.1+ i Fabric API (26.1.2).
+Odliczanie (cooldown) liczone jest osobno dla każdego gracza i każdego miecza.
 
-Test w grze bez instalowania: `./gradlew runClient`
+## Przepisy (crafting)
 
-## Miecze
-- Miecz Gromu: uderz gracza -> piorun (odnowienie 40 s)
-- Miecz Żniwiarza: Ostrość II, każde zabójstwo +1 Ostrość
-- Miecz Detonatora: uderz gracza -> 10 TNT obok niego (odnowienie 2 min)
+- **Miecz Pioruna**: 3× pręt piorunochronu, trident, 3× sztabka złota
+- **Miecz TNT**: 5× TNT, miecz żelazny, 2× pręt blaze
+- **Miecz Teleportacji**: netherytowy sztab, 2× miecz diamentowy, 4× blok miedzi
 
-Miecz Żniwiarza z karty kreatywnej nie ma Ostrości II. Dostaniesz go komendą:
-    /give @s swordsmod:reaper_sword[enchantments={sharpness:2}]
+## Budowanie na GitHub
 
-## Bez instalowania Javy (GitHub)
-1. Załóż darmowe repozytorium na github.com i wrzuć do niego CAŁĄ zawartość folderu (razem z ukrytym `.github`).
-2. Wejdź w zakładkę Actions, poczekaj aż build się zakończy (kilka minut).
-3. Kliknij ostatni przebieg i pobierz `swordsmod-jar` -> w środku jest gotowy .jar.
+1. Wrzuć całą zawartość tego zip-a jako repo (lub rozpakuj do istniejącego repo).
+2. Workflow `.github/workflows/build.yml` uruchomi się automatycznie przy pushu i
+   zbuduje `.jar` (Gradle + JDK 25 są instalowane w akcji — nie trzeba niczego
+   doinstalowywać lokalnie).
+3. Gotowy plik `.jar` znajdziesz w zakładce **Actions** → wybrany przebieg →
+   **Artifacts** → `magicswords-jar`.
+
+Lokalnie (jeśli masz zainstalowany Gradle i JDK 25):
+
+```
+gradle build
+```
+
+Plik wynikowy pojawi się w `build/libs/magicswords-1.0.0.jar`.
+
+## Uwaga dot. wersji 26.1.2
+
+Minecraft 26.1.2 jest bardzo świeżą, nieobfuskowaną wersją działającą na
+oficjalnych mapowaniach Mojanga (nie Yarn). Projekt jest skonfigurowany zgodnie
+z oficjalnym przewodnikiem portowania Fabric na 26.1
+(https://docs.fabricmc.net/develop/porting/), ale ze względu na to, jak nowa
+jest ta wersja, pojedyncze nazwy klas/metod w Fabric API mogły się jeszcze
+zmienić. Jeśli build w Actions się wysypie na konkretnej linii, to niemal
+zawsze drobna zmiana nazwy – GitHub pokaże dokładnie, w którym miejscu.

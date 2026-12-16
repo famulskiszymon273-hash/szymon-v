@@ -1,19 +1,22 @@
 {
-	"schemaVersion": 1,
-	"id": "swordsmod",
-	"version": "${version}",
-	"name": "Trzy Miecze",
-	"description": "Trzy specjalne miecze: Miecz Gromu, Miecz Żniwiarza i Miecz Detonatora.",
-	"authors": ["Ty"],
-	"license": "CC0-1.0",
-	"environment": "*",
-	"entrypoints": {
-		"main": ["pl.swordsmod.SwordsMod"]
-	},
-	"depends": {
-		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.1.2",
-		"java": ">=25",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "magicswords",
+  "version": "${version}",
+  "name": "Magic Swords",
+  "description": "Trzy magiczne miecze: piorunowy, TNT i teleportujący. Dostępne w zakładce Creative.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.magicswords.MagicSwordsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
 }
